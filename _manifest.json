@@ -6948,5 +6948,25 @@
       "04-features": "04-use-case.png",
       "05-packaging": "05-packaging.png"
     }
+  },
+  "p006": {
+    "dir": "圣诞壁炉桌面摆件",
+    "slots": {
+      "01-main": "01-main.png",
+      "02-detail": "02-detail.png",
+      "03-third": "03-third.png",
+      "04-features": "04-features.png",
+      "05-packaging": "05-packaging.png"
+    }
+  },
+  "p018": {
+    "dir": "圣诞收纳篮摆件",
+    "slots": {
+      "01-main": "01-main.png",
+      "02-detail": "02-detail.png",
+      "03-third": "03-third.png",
+      "04-features": "04-features.png",
+      "05-packaging": "05-packaging.png"
+    }
   }
 }
