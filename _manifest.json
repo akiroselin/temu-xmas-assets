@@ -219,16 +219,6 @@
       "05-packaging": "05-packaging.png"
     }
   },
-  "p160": {
-    "dir": "自然/礼品花束/手工针织圣诞树摆件",
-    "slots": {
-      "01-main": "01-main.png",
-      "02-detail": "02-detail.png",
-      "03-third": "03-size-reference.png",
-      "04-features": "04-features.png",
-      "05-packaging": "05-packaging.png"
-    }
-  },
   "p161": {
     "dir": "勾线/披萨钩织帽",
     "slots": {
@@ -425,16 +415,6 @@
       "01-main": "01-main.png",
       "02-detail": "02-detail.png",
       "03-third": "03-lifestyle.png",
-      "04-features": "04-features.png",
-      "05-packaging": "05-packaging.png"
-    }
-  },
-  "p181": {
-    "dir": "自然/礼品花束/针织圣诞树屋",
-    "slots": {
-      "01-main": "01-main.png",
-      "02-detail": "02-detail.png",
-      "03-third": "03-size-reference.png",
       "04-features": "04-features.png",
       "05-packaging": "05-packaging.png"
     }
@@ -6946,26 +6926,6 @@
       "02-detail": "03-detail.png",
       "03-third": "02-lifestyle.png",
       "04-features": "04-use-case.png",
-      "05-packaging": "05-packaging.png"
-    }
-  },
-  "p006": {
-    "dir": "圣诞壁炉桌面摆件",
-    "slots": {
-      "01-main": "01-main.png",
-      "02-detail": "02-detail.png",
-      "03-third": "03-third.png",
-      "04-features": "04-features.png",
-      "05-packaging": "05-packaging.png"
-    }
-  },
-  "p018": {
-    "dir": "圣诞收纳篮摆件",
-    "slots": {
-      "01-main": "01-main.png",
-      "02-detail": "02-detail.png",
-      "03-third": "03-third.png",
-      "04-features": "04-features.png",
       "05-packaging": "05-packaging.png"
     }
   }
